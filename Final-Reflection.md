@@ -23,3 +23,11 @@ Across the labs I saw the same problem several times. LLMs can sound confident e
 ## Skills gained and next steps
 
 During this module I gained practical experience with scikit-learn, PyTorch, Hugging Face Transformers, PEFT and TRL, LangChain, Ollama, ChromaDB, Streamlit, n8n and Git/GitHub. Group work in Lab 2 also showed me the value of starting from the user's real needs and comparing ideas before choosing a solution. Next, I would like to improve my RAG system with better evaluation, and build agents that check their own actions before reporting back to the user.
+
+## What I would do differently
+
+Looking back, several of my results were weaker than they could have been because of how I tested them. In Lab 4 I trained on only 34 examples for five epochs with no validation set, so the low final loss probably meant memorisation rather than learning, and I could not show this. Next time I would hold back a test set and compare against a RAG baseline on the same questions. In Lab 5 I judged the RAG system by trying questions myself; I would now measure retrieval and answer quality properly, for example with recall@k and a faithfulness check. In Lab 6, the n8n bug came from a node set to $now, which I only found because I checked the calendar myself. Since then I check what a tool actually did rather than what the agent says it did.
+
+Lab 2 was different from the others because there was no code. Our group's first idea, a smartwatch, sounded good, but when we compared it with what students actually needed, a smart cap was cheaper and solved the real problem directly. Using Claude as a design partner sped up our brainstorming, but the useful decisions came from arguing about the user's needs as a group. I learned to judge an AI tool's suggestions rather than accept them.
+
+These lessons also shaped my C1 report. Lab 4 is why I limited fine-tuning to extraction rather than using it to add knowledge, Lab 5 is why the design allows the system to say it does not know, and the Sinhala translation error in Lab 5 is why I combined graph and passage retrieval, so that one faulty step does not decide the answer.
