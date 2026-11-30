@@ -1,4 +1,4 @@
-# Group 4 – Members
+# Group 4 - Members
 
 
 | Name | Student number |
@@ -7,4 +7,4 @@
 | Kaluarachchige Kaluarachchi | 10967090 |
 | Ilekuttige Fernando | 10967060 |
 | Merinage STC | 10967058 |
-| *One pending* | |
+
